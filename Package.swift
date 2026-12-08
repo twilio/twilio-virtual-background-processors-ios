@@ -18,13 +18,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TwilioVirtualBackgroundProcessors",
-            url: "https://github.com/twilio/twilio-virtual-background-processors-ios/releases/download/5.11.3/TwilioVirtualBackgroundProcessors.xcframework.zip",
-            checksum: "4ba342a7f0dcecb7eaa63e94c9f46cc57155ee8140256670c00fe30fcd911740"
+            url: "https://github.com/twilio/twilio-virtual-background-processors-ios/releases/download/6.0.0/TwilioVirtualBackgroundProcessors.xcframework.zip",
+            checksum: "d22f351d89ed5bd6852172b85201deb131bbe3c2f6d8d5ce7f6839d5a570a8f7"
         ),
         .binaryTarget(
             name: "TwilioVirtualBackgroundProcessors-static",
-            url: "https://github.com/twilio/twilio-virtual-background-processors-ios/releases/download/5.11.3/TwilioVirtualBackgroundProcessors-static.xcframework.zip",
-            checksum: "261a81a1efe9fca58047d7820f29f455334f4756eae4b2124072779c2de36220"
+            url: "https://github.com/twilio/twilio-virtual-background-processors-ios/releases/download/6.0.0/TwilioVirtualBackgroundProcessors-static.xcframework.zip",
+            checksum: "c023ee8d7ad7adb5abf236cf381ac389be81b03a8acc84720cfe4bf8948fa6ba"
         )
     ]
 )
