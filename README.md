@@ -21,7 +21,7 @@ source 'https://github.com/CocoaPods/Specs'
 platform :ios, '12.2'
 
 target 'TARGET_NAME' do
-    pod 'TwilioVirtualBackgroundProcessors', '~> 5.11.0'
+    pod 'TwilioVirtualBackgroundProcessors', '~> 5.11'
 end
 ```
 
