@@ -1,6 +1,6 @@
 # Twilio Virtual Background Processors for iOS
 
-This repository contains releases of Twilio's Virtual Background Processors which plug into Twilio's Programmable Video SDK. These releases can be consumed using Swift Package Manager, CocoaPods or manual integration into your project.
+This repository contains releases of Twilio's Virtual Background Processors which plug into Twilio's Programmable Video SDK. These releases can be consumed using Swift Package Manager or manual integration into your project. Starting with 6.0.0, the processors are no longer published to CocoaPods.
 
 ### Swift Package Manager
 
@@ -10,7 +10,10 @@ In your Build Settings, you will also need to modify `Other Linker Flags` to inc
 
 ### CocoaPods Integration
 
-We support integration using CocoaPods as well. You can add Programmable Video to your project using the following example Podfile:
+> [!IMPORTANT]
+> CocoaPods Trunk became read-only on December 2, 2026 and no longer accepts new releases. **6.0.0 and later are not available via CocoaPods.** Please migrate to [Swift Package Manager](#swift-package-manager) to receive new releases.
+
+5.11.3 and earlier remain available on CocoaPods. To keep using CocoaPods with the last published release, add the following to your `Podfile`:
 
 ```
 source 'https://github.com/CocoaPods/Specs'
@@ -18,7 +21,7 @@ source 'https://github.com/CocoaPods/Specs'
 platform :ios, '12.2'
 
 target 'TARGET_NAME' do
-    pod 'TwilioVirtualBackgroundProcessors', '~> 5.10'
+    pod 'TwilioVirtualBackgroundProcessors', '~> 5.11.0'
 end
 ```
 
